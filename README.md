@@ -1,7 +1,7 @@
 <h1 align="center">Toluwani Moses Bakare</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=18&duration=3000&pause=1000&color=3A86FF&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;JavaScript+%7C+React+%7C+Node.js+%7C+TypeScript;Building+Scalable+Digital+Products;Tech+%7C+AI+%7C+Growth" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=18&duration=3000&pause=1000&color=3A86FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;JavaScript+%7C+TypeScript+%7C+Python;React+%7C+Node.js+%7C+AI+Products;Building+Scalable+Digital+Products" />
 </p>
 
 <p align="center">
@@ -18,20 +18,22 @@
 
 ## Profile
 
-Full Stack Web Developer and Digital Creative focused on building scalable digital products and strong online systems.
+Full Stack Developer building web products, AI tools and open source software with JavaScript, TypeScript and Python.
 
-I work across development, branding, and digital strategy, helping individuals and businesses grow through technology. My long term focus is on AI driven solutions and modern web systems.
+Founder of Zyntract, a contract workspace for freelancers and agencies. I also build in public, from KAZ, my local first desktop AI assistant for Fedora Linux, to tools that help students and everyday users get real work done.
+
+My focus is simple. Build useful products, ship them, and keep improving them in the open.
 
 ---
 
 ## Core Work
 
 Full Stack Development  
+AI Products and Automation  
 Frontend and Backend Systems  
+Open Source  
 SEO Optimization  
 Digital Branding and Strategy  
-Content and Media Production  
-Growth and Visibility Systems  
 
 ---
 
@@ -41,6 +43,7 @@ Growth and Visibility Systems
 
 <img src="https://img.shields.io/badge/JavaScript-0B0F19?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
 <img src="https://img.shields.io/badge/TypeScript-0B0F19?style=for-the-badge&logo=typescript&logoColor=3178C6" />
+<img src="https://img.shields.io/badge/Python-0B0F19?style=for-the-badge&logo=python&logoColor=FFD43B" />
 <img src="https://img.shields.io/badge/React-0B0F19?style=for-the-badge&logo=react&logoColor=61DAFB" />
 <img src="https://img.shields.io/badge/Node.js-0B0F19?style=for-the-badge&logo=node.js&logoColor=6DA55F" />
 <img src="https://img.shields.io/badge/PHP-0B0F19?style=for-the-badge&logo=php&logoColor=777BB4" />
@@ -76,11 +79,11 @@ Growth and Visibility Systems
 ## Contact
 
 WhatsApp  
-+2348026322742  
++2348026322742
 
 Email  
 mosesbakare48@gmail.com  
-contact@tmb.it.com  
+contact@tmb.it.com
 
 ---
 
